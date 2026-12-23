@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+*.log
+
+# Generated from scripts/generate-icons.js
+client/icon-*.png
